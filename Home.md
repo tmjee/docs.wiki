@@ -2,6 +2,7 @@ Concurrency Theory and Practice
 
 - [Synchronization Optimization](http://www.ibm.com/developerworks/java/library/j-jtp10185/)
 - [All Java Practice series in IBM Works](http://www.ibm.com/developerworks/views/java/libraryview.jsp?search_by=practice:)
+- [5 Things You Didn’t Know About Synchronization in Java and Scala](http://blog.takipi.com/5-things-you-didnt-know-about-synchronization-in-java-and-scala/)
 - [Basic Concurrency](http://docs.oracle.com/javase/tutorial/essential/concurrency/further.html)
 
 Microbenchmarking 
