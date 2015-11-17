@@ -8,3 +8,5 @@ Microbenchmarking
 - [StackOverflow Writing Micro Benchmarking](http://stackoverflow.com/questions/504103/how-do-i-write-a-correct-micro-benchmark-in-java)
 - [Anotomy of a flawed Benchmark](https://www.ibm.com/developerworks/java/library/j-jtp02225/)
 
+JVM Optimisation
+- [Possible Optimisation by JVM](https://docs.oracle.com/javase/8/docs/technotes/guides/vm/performance-enhancements-7.html)
