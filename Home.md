@@ -12,3 +12,7 @@ Microbenchmarking
 
 JVM Optimisation
 - [Possible Optimisation by JVM](https://docs.oracle.com/javase/8/docs/technotes/guides/vm/performance-enhancements-7.html)
+
+Statistics
+- [How to analyse Data using Average](http://betterexplained.com/articles/how-to-analyze-data-using-the-average/)
+- [Patterns and Practices](http://perftesting.codeplex.com/wikipage?title=Explained%3a%20Key%20Mathematic%20Principles%20for%20Performance%20Testers&referringTitle=Performance%20Testing)
